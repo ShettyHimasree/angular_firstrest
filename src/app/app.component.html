@@ -1,4 +1,54 @@
 
-<app-data2></app-data2>
-<app-data></app-data>
-<app-product-card></app-product-card>
+<!-- Navigation Bar -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+  <div class="container">
+    <a class="navbar-brand" routerLink="/home">
+      <i class="fas fa-code"></i> Angular Demo
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item">
+          <a class="nav-link" routerLink="/home" routerLinkActive="active">Home</a>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown">
+            Components
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" routerLink="/boot">Bootstrap Examples</a></li>
+            <li><a class="dropdown-item" routerLink="/form-builder">Form Builder</a></li>
+            <li><a class="dropdown-item" routerLink="/reactive">Reactive Forms</a></li>
+            <li><a class="dropdown-item" routerLink="/form">Simple Form</a></li>
+            <li><a class="dropdown-item" routerLink="/apiclient">API Client</a></li>
+            <li><a class="dropdown-item" routerLink="/addloan">Add Loan</a></li>
+            <li><a class="dropdown-item" routerLink="/asyncapp">Async Operations</a></li>
+            <li><a class="dropdown-item" routerLink="/data">Data Management</a></li>
+            <li><a class="dropdown-item" routerLink="/data2">Data Analytics</a></li>
+            <li><a class="dropdown-item" routerLink="/product-card">Product Cards</a></li>
+            <li><a class="dropdown-item" routerLink="/photos-c">Photo Gallery</a></li>
+          </ul>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Main Content Area -->
+<main class="main-content">
+  <router-outlet></router-outlet>
+</main>
+
+<!-- Footer
+<footer class="footer bg-dark text-white py-4 mt-5">
+  <div class="container">
+    <div class="row">
+      <div class="col-md-12 text-center">
+        <p>&copy; 2024 Angular Components Demo. Built with ❤️ and Angular.</p>
+      </div>
+    </div>
+  </div>
+</footer> -->
+

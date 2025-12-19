@@ -1,0 +1,109 @@
+<p>addloan works!</p>
+
+<p>form works!</p>
+
+ <h3>Apply for Loan Template Driven -  Form</h3>
+<div class="container">
+  <form (ngSubmit)="onSubmit()">
+    <div class="form-group">
+      <label for="">LoanId</label>
+      <!-- constructor(
+   public loanId ?: number,
+   public borrowerName ?: string,
+   public dateBorrowed ?: string,
+   public tenure ?: number,
+   public balanceEMI ?: number,
+   public loanStatus ?: boolean,
+   public amount ?: number
+  ) -->
+      <input
+        type="text"
+        class="form-control"
+        id="loanId"
+        name="loanId"
+        minlength="8"
+        required
+        [(ngModel)]="loan.loanId"
+        #lid="ngModel"
+      />
+      <div *ngIf="lid.invalid && lid.touched" class="alert">
+
+        <div *ngIf="lid.errors?.['required']">LoanId is required</div>
+        <div *ngIf="lid.errors?.['minlength']">
+          LoanId must be at least 8 chars long
+        </div>
+      </div>
+    </div>
+
+    <div class="form-group">
+      <label for="">BorrowerName</label>
+      <input
+        type="text"
+        class="form-control"
+        id="name"
+        [(ngModel)]="loan.borrowerName"
+        name="brand"
+      />
+    </div>
+    <div class="form-group">
+      <label for="description">Description</label>
+      <input
+        type="text"
+        class="form-control"
+        id="description"
+        [(ngModel)]="loan.dateBorrowed"
+        name="description"
+      />
+    </div>
+
+
+    <div class="form-group">
+      <label for="qty">Loan tenure</label>
+      <input
+        type="number"
+        class="form-control"
+        id="qty"
+        [(ngModel)]="loan.tenure"
+        name="qty"
+        min="0"
+      />
+    </div>
+    <div class="form-group">
+      <label for="">BalanceEMI </label>
+      <input
+        type="number"
+        class="form-control"
+        id="price"
+        [(ngModel)]="loan.balanceEMI"
+        name="price"
+        min="0"
+        step="0.01"
+      />
+    </div>
+    <div class="form-group">
+      <label for="">Loan Status</label>
+      <input
+        type="number"
+        class="form-control"
+        id="price"
+        [(ngModel)]="loan.loanStatus"
+        name="price"
+        min="0"
+        step="0.01"
+      />
+    </div>
+    <div class="form-group">
+      <label for="">Amount </label>
+      <input
+        type="number"
+        class="form-control"
+        id="price"
+        [(ngModel)]="loan.amount"
+        name="price"
+        min="0"
+        step="0.01"
+      />
+    </div>
+    <button  type="submit">Submit</button>
+  </form>
+</div>

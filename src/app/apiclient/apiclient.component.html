@@ -1,0 +1,37 @@
+<p>apiclient works!</p>
+
+<div>
+    <div>
+            Enter product Id:<input type="text" name="pid"  [(ngModel)]="loanId">
+            <button name="find" (click)="fetchProductById()">Search</button>
+
+        </div>    getAllLoan
+            <button name="find" (click)="getAllLoan()">SearchAll</button>
+
+        <div id="c" *ngFor="let loan of loanAll">
+        <p style="background-color: blueviolet; color: aliceblue">
+            {{ loan.borrowerName }} |
+            {{ loan.dateBorrowed }} |
+            {{ loan.tenure }} |
+            {{ loan.balanceEMI }} |
+            {{ loan.loanStatus }}|
+            {{loan.amount}}
+        </p>
+         </div>
+    <div>
+        <h3>{{loan?.borrowerName}} {{loan?.dateBorrowed}} {{loan?.tenure}} {{loan?.balanceEMI}} {{loan?.loanStatus}} {{loan?.amount}} </h3>
+
+        <!-- loanId ?: number,
+   public borrowerName ?: string,
+   public dateBorrowed ?: string,
+   public tenure ?: number,
+   public balanceEMI ?: number,
+   public loanStatus ?: boolean,
+   public amount ?: number -->
+    </div>
+
+    <input type="text"  [(ngModel)]="loadIdd" />
+    <button (click)="deleteId()" >DELETE</button>
+
+
+</div>
